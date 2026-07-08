@@ -1,0 +1,24 @@
+
+.btn{
+    padding: 8px;
+    border-radius: 3px;
+    text-transform: capitalize;
+    cursor: pointer;
+    color: $color-white;
+
+    &-pri{
+        background-color: $color-primary;
+        border: 1px solid $color-primary;
+
+        &:hover, &:focus, &:active{
+            background-color: darken($color-primary, 5%);
+        }
+    }
+    &-sec{
+        background-color: $color-sec;
+        border: 1px solid $color-sec;
+        &:hover, &:focus, &:active{
+            background-color: lighten($color-sec, 5%);
+        }
+    }
+}
